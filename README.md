@@ -84,6 +84,11 @@ Jogo 8-bit no navegador que ensina Python do zero através de aventura, runas de
 ## Últimas atualizações
 
 <!-- UPDATES:START -->
+- `2026-11-28` — docs: README completo e atualização automática das últimas mudanças
+- `2026-10-21` — docs: adiciona descricao do projeto de agendamento da Gringa Chloe
+- `2026-10-21` — docs: adiciona projeto de agendamento da Gringa Chloe na vitrine
+- `2026-09-20` — Add Caslu SysCare to featured projects.
+- `2026-09-19` — feat: portfolio showcase with client projects and BYTEQUEST
 <!-- UPDATES:END -->
 
 _Esta lista é atualizada automaticamente a cada push na branch principal._
