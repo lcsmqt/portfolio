@@ -80,3 +80,10 @@ Jogo 8-bit no navegador que ensina Python do zero através de aventura, runas de
 - LinkedIn: [lucas-mesquita](https://www.linkedin.com/in/lucas-mesquita-18711936a)
 - E-mail: lcssmqt@gmail.com
 - Instagram: [@lmsqt_](https://www.instagram.com/lmsqt_)
+
+## Últimas atualizações
+
+<!-- UPDATES:START -->
+<!-- UPDATES:END -->
+
+_Esta lista é atualizada automaticamente a cada push na branch principal._
