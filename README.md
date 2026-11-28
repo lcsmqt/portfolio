@@ -84,6 +84,7 @@ Jogo 8-bit no navegador que ensina Python do zero através de aventura, runas de
 ## Últimas atualizações
 
 <!-- UPDATES:START -->
+- `2026-11-28` — fix: script de atualização do README e branches do workflow
 - `2026-11-28` — docs: README completo e atualização automática das últimas mudanças
 - `2026-10-21` — docs: adiciona descricao do projeto de agendamento da Gringa Chloe
 - `2026-10-21` — docs: adiciona projeto de agendamento da Gringa Chloe na vitrine
